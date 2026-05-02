@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: bc7d0b5f769f124499f2fdea1b5df2ed
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - DengXian
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 6051462e99af70e47a1f4770a8fd1535, type: 3}
+  - {fileID: 12800000, guid: 49e184d02b642b64da8d4e090eac655f, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
